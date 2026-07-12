@@ -7,6 +7,9 @@ export it (heights + thermal-area colour/marker) as `boundary.dat`. This is
 a preprocessor, not just a viewer — the ABL solver runs separately and
 consumes the exported file.
 
+<img width="1280" height="688" alt="image" src="https://github.com/user-attachments/assets/2d6189c1-b032-4038-bb48-7866b0da2284" />
+
+
 ## What it does
 
 1. Loads from the `in/` folder:
